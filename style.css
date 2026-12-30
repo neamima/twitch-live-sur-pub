@@ -1,0 +1,9 @@
+/* La copie du live recouvre exactement le grand lecteur. */
+#live-sur-pub {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  object-fit: contain;
+}

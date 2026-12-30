@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Twitch : live par-dessus la pub",
+  "version": "1.0",
+  "description": "Pendant une pub Twitch : coupe le son de la pub et affiche le live par-dessus, avec le son.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.twitch.tv/*"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}
